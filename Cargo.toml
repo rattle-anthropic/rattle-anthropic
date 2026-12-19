@@ -1,0 +1,8 @@
+[package]
+name = "rattle-driver"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Reference AnTT contract and formal MIR verification driver for Rattle"
+
+[dependencies]
